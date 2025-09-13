@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/Login",
+    "pages/Index",
+    "pages/Owner",
+    "pages/NetMusic",
+    "pages/Order",
+    "pages/Collection",
+    "pages/Set",
+    "pages/Register"
+  ]
+}
